@@ -16,7 +16,7 @@
       <label xml:lang="de" text="Buch"/>
       <label xml:lang="en" text="Book"
              description="Books written by a single author or collaboratively based on research or scholarly findings generally derived from peer reviewed funding."/>
-      <label xml:lang="x-mapping-xpath" text="{pattern:genre(book)} or {pattern:genre(collection)} or {pattern:genre(proceedings)} or {pattern:genre(lexicon)} or {pattern:genre(festschrift)}" />
+      <label xml:lang="x-mapping-xpath" text="{pattern:genre(book)} or {pattern:genre(collection)} or {pattern:genre(proceedings)} or {pattern:genre(lexicon)} or {pattern:genre(festschrift)} or {pattern:genre(exhibition_catalogue)}" />
     </category>
     <category ID="book-chapter">
       <label xml:lang="de" text="Buchkapitel"/>
@@ -62,7 +62,7 @@
       <label xml:lang="de" text="Zeitschriftenartikel"/>
       <label xml:lang="en" text="Journal article"
              description="Articles in peer-reviewed publications that disseminate the results of original research and scholarship."/>
-      <label xml:lang="x-mapping-xpath" text="({pattern:genre(article)} or {pattern:genre(preface)} or {pattern:genre(comment)}) and {pattern:host-genre(journal)}" />
+      <label xml:lang="x-mapping-xpath" text="({pattern:genre(article)} or {pattern:genre(preface)} or {pattern:genre(data_paper)} or {pattern:genre(comment)}) and {pattern:host-genre(journal)}" />
     </category>
     <category ID="journal-issue">
       <label xml:lang="de" text="Zeitschriftenausgabe"/>
@@ -100,7 +100,7 @@
       <label xml:lang="de" text="Blogbeitrag"/>
       <label xml:lang="en" text="Blog post"
              description="A piece of writing or other item of content published on a blog. Only available in API 3.0+"/>
-      <label xml:lang="x-mapping-xpath" text="{pattern:genre(article)} and {pattern:host-genre(blog)}" />
+      <label xml:lang="x-mapping-xpath" text="({pattern:genre(article)} or {pattern:genre(blog_entry)}) and {pattern:host-genre(blog)}" />
     </category>
     <category ID="preprint">
       <label xml:lang="de" text="Preprint"/>
@@ -273,7 +273,7 @@
     <category ID="other">
       <label xml:lang="de" text="Andere"/>
       <label xml:lang="en" text="Other" description="Any other type of work."/>
-      <label xml:lang="x-mapping-xpath" text="{pattern:genre(article)} and {pattern:no-host()}" />
+      <label xml:lang="x-mapping-xpath" text="({pattern:genre(article)} and {pattern:no-host()}) or {pattern:genre(other)}" />
     </category>
 
   </categories>
