@@ -519,6 +519,11 @@
           <label xml:lang="en" text="Work, personnel and organization" />
           <label xml:lang="x-mapping" text="destatis:3010" />
         </category>
+		<category ID="05.01.07">
+          <label xml:lang="de" text="Data Science in Energy and Environment" />
+          <label xml:lang="en" text="Data Science in Energy and Environment" />
+          <label xml:lang="x-mapping" text="destatis:2905" />
+        </category>
         <category ID="05.01.14">
           <label xml:lang="de" text="Didaktik der Wirtschaftslehre" />
           <label xml:lang="en" text="Economic Education" />
@@ -1021,6 +1026,11 @@
         <label xml:lang="de" text="Bioinformatics and Computational Biophysics" />
         <label xml:lang="x-mapping" text="destatis:3540" />
       </category>
+	  <category ID="09.01.26">
+        <label xml:lang="de" text="Biologische und Genomische Behandlungsansätze" />
+        <label xml:lang="en" text="Biological and Genomic Treatment Approaches" />
+        <label xml:lang="x-mapping" text="destatis:4010" />
+      </category>
       <category ID="09.01.22">
         <label xml:lang="de" text="Bionanotechnologie" />
         <label xml:lang="en" text="Bionanotechnology" />
@@ -1425,7 +1435,12 @@
         <label xml:lang="de" text="Maschinenbau und Verfahrenstechnik" />
         <label xml:lang="x-mapping" text="destatis:6900" />
         <category ID="18.03.03">
-          <label xml:lang="de" text="Institut für Mechatronik und Systemdynamik" />
+		  <valid until="2025-06"> 
+            <label xml:lang="de" text="Institut für Mechatronik und Systemdynamik" />
+		  </valid>
+		  <valid from="2025-07">
+           <label xml:lang="de" text="Mechatronik und Autonome Systeme" />
+          </valid>
           <label xml:lang="x-mapping" text="destatis:6750" />
           <category ID="18.03.26">
             <label xml:lang="de" text="Mechanik und Robotik" />
@@ -1524,9 +1539,15 @@
             <label xml:lang="x-mapping" text="destatis:6940" />
           </category>
           <category ID="18.03.20">
+          <valid until="2026-01">
             <label xml:lang="de" text="Transportsysteme und -logistik" />
             <label xml:lang="en" text="Transport Systems and Logistics" />
             <label xml:lang="x-mapping" text="destatis:6950" />
+             </valid>
+           <valid from="2026-02">
+            <label xml:lang="de" text="Technische Logistik" />
+            <label xml:lang="x-mapping" text="destatis:6950" />
+            </valid>
           </category>
           <category ID="10.32">
             <label xml:lang="de" text="Virtuelle Produktentwicklung" />
@@ -1682,16 +1703,29 @@
         </category>
         <category ID="14.05.01">
           <label xml:lang="x-eva" text="2" />
-          <label xml:lang="de" text="Innere Klinik (Tumorforschung)" />
-          <label xml:lang="en" text="Clinic for Internal Medicine (Tumor Research)" />
+          <valid until="2026-06">
+            <label xml:lang="de" text="Innere Klinik (Tumorforschung)" />
+            <label xml:lang="en" text="Clinic for Internal Medicine (Tumor Research)" />
+          </valid>
+          <valid from="2026-07">
+          <label xml:lang="de" text="Klinik für Medizinische Onkologie" />
+          </valid>
           <label xml:lang="x-mapping" text="destatis:4936" />
         </category>
+		<valid until="2025-08">
         <category ID="14.07">
           <label xml:lang="de" text="Klinik für Infektiologie" />
           <label xml:lang="en" text="Clinic for Infectious Diseases" />
           <label xml:lang="x-eva" text="68" />
           <label xml:lang="x-mapping" text="destatis:4940" />
         </category>
+		</valid>
+		<valid from="2025-09">
+		<category ID="14.07.01">         
+          <label xml:lang="de" text="Klinik für Infektiologie und Nephrologie" />
+          <label xml:lang="x-mapping" text="destatis:4940" />
+        </category>
+		</valid>
         <category ID="14.04.04">
           <label xml:lang="x-eva" text="37" />
           <label xml:lang="de" text="Klinik für Kardiologie und Angiologie" />
@@ -1770,12 +1804,14 @@
           <label xml:lang="x-eva" text="38" />
           <label xml:lang="x-mapping" text="destatis:4730" />
         </category>
+		<valid until="2025-08">
         <category ID="14.04.06">
           <label xml:lang="de" text="Klinik für Nephrologie" />
           <label xml:lang="en" text="Clinic for Nephrology" />
           <label xml:lang="x-eva" text="42" />
           <label xml:lang="x-mapping" text="destatis:4940" />
         </category>
+		</valid>
         <category ID="14.01.13">
           <label xml:lang="de" text="Klinik für Neurochirurgie Wirbelsäulenchirurgie" />
           <label xml:lang="en" text="Clinic for Neurosurgery" />
@@ -1908,11 +1944,13 @@
           <label xml:lang="en" text="Institute of Human Genetics" />
           <label xml:lang="x-mapping" text="destatis:4750" />
         </category>
+        <valid until="2013-02">
         <category ID="14.02.01">
           <label xml:lang="x-eva" text="7" />
           <label xml:lang="de" text="Institut für Hygiene und Arbeitsmedizin" />
           <label xml:lang="x-mapping" text="destatis:4780" />
         </category>
+        </valid>
         <category ID="14.02.02">
           <label xml:lang="x-eva" text="8" />
           <label xml:lang="de" text="Institut für Immunologie" />
@@ -2061,6 +2099,10 @@
             <label xml:lang="de" text="Westdeutsches Magen- und Darmzentrum " />
             <label xml:lang="x-mapping" text="destatis:4936" />
           </category>
+		  <category ID="14.05.59">
+            <label xml:lang="de" text="Institut für Sport- und Bewegungstherapie am WTZ" />
+            <label xml:lang="x-mapping" text="destatis:4936" />
+          </category>
         </category>
         <category ID="14.05.13">
           <label xml:lang="de" text="Essener Zentrum für seltene Erkrankungen (EZSE)" />
@@ -2112,7 +2154,15 @@
           <label xml:lang="de" text="Zentrum für virtuelle und erweiterte Realität in der Medizin (ZvRM)" />
           <label xml:lang="en" text="Center for Virtual and  Extended Reality in Medicine (ZvRM)" />
           <label xml:lang="x-mapping" text="destatis:4400" />
-        </category>        
+        </category>
+        <category ID="WBE">
+           <label xml:lang="de" text="Westdeutsche Biobank Essen (WBE)" />
+           <label xml:lang="x-mapping" text="destatis:4400" />
+        </category>  
+        <category ID="WDAZ">
+           <label xml:lang="de" text="Westdeutsches Amyloidosezentrum (WDAZ)" />
+           <label xml:lang="x-mapping" text="destatis:4400" />
+        </category> 
         <category ID="14.30">
           <label xml:lang="de" text="Ruhrlandklinik Essen – Universitätsklinik" />
           <label xml:lang="x-eva" text="1" />
@@ -2321,6 +2371,11 @@
             <label xml:lang="de" text="Adaptive Systeme" />
             <label xml:lang="en" text="Adaptive Systems" />
             <label xml:lang="x-mapping" text="destatis:3520" />
+          </category>
+          <category ID="GeKI">
+            <label xml:lang="de" text="Generative KI im Software Engineering" />
+            <label xml:lang="en" text="Generative AI in Software Engineering" />
+            <label xml:lang="x-mapping" text="destatis:3560" />
           </category>
           <category ID="18.01.07">
             <label xml:lang="de" text="Intelligente Systeme" />
